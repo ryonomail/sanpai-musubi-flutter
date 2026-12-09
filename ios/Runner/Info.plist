@@ -2,6 +2,16 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>参拝した神社の場所を記録するために使用します</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>参拝した神社の場所を記録するために使用します</string>
+	<key>NSCameraUsageDescription</key>
+	<string>参拝の写真を撮影するために使用します</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>参拝の写真をライブラリから選択するために使用します</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>参拝の写真を保存するために使用します</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
